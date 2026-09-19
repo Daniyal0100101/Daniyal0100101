@@ -26,7 +26,7 @@ Full-stack engineer building applied AI products that stay clear, inspectable, a
 <tr>
 <td width="50%" valign="top">
 
-**🛡️ AegisFlow**
+**🛡️ [AegisFlow](https://github.com/Daniyal0100101/aegisflow)**
 
 Multi-agent operational decision simulator with workflow orchestration, critic review, and human override.
 
@@ -39,12 +39,12 @@ Multi-agent operational decision simulator with workflow orchestration, critic r
 </td>
 <td width="50%" valign="top">
 
-**🚨 RescueRoute AI**
+**🚨 [RescueRoute AI](https://github.com/Daniyal0100101/rescueroute-ai)**
 
 Autonomous disaster-response fleet coordination system built solo in 48h at a LabLab hackathon.
 
 - A\* pathfinding over a **2,500-cell dynamic grid** with live obstacle avoidance
-- SSE real-time sync at **1-second refresh cycles**
+- SSE real-time sync with **1-second simulation polling**
 - 3-tier microservice architecture with **2,100+ LOC** under hackathon constraints
 
 `FastAPI` `Next.js` `Gemini AI` `SSE` `Python`
@@ -54,9 +54,9 @@ Autonomous disaster-response fleet coordination system built solo in 48h at a La
 <tr>
 <td width="50%" valign="top">
 
-**🧬 OncoTriage AI**
+**🧬 [OncoTriage AI](https://github.com/Daniyal0100101/oncotriage-ai)**
 
-Genomic variant review copilot for clinical decision-support workflows.
+Genomic variant review copilot for research-oriented decision-support workflows.
 
 - Evidence lookup pipeline **decoupled from model scoring** to reduce overclaiming
 - Explicit inference-failure handling with safe LIVE / DEMO fallback modes
@@ -67,19 +67,31 @@ Genomic variant review copilot for clinical decision-support workflows.
 </td>
 <td width="50%" valign="top">
 
-**✍️ AI Prompt Optimizer**
+**🔌 [Binance MCP Server](https://github.com/Daniyal0100101/binance-mcp-server)**
 
-Web app for structured LLM prompt refinement, comparison, and output evaluation.
+Hardened MCP server for Binance market data, account operations, and trading workflows.
 
-- Production-ready deployment on **Vercel**
-- Built around prompt iteration, output comparison, and fast developer feedback
-- Simple production workflow with one-click copy and structured result views
+- Expanded the original implementation from **10 to 20 MCP tools**
+- Added timestamp synchronization, retry handling, additional order types, and exact balance calculations
+- Updated MCP SDK integration with regression tests, type checking, linting, and production hardening
 
-`Next.js` `Gemini API` `Vercel`
+`TypeScript` `Node.js` `MCP` `Binance API`
 
 </td>
 </tr>
 </table>
+
+## Open Source
+
+**[Aegra](https://github.com/aegra/aegra/pull/448)**
+
+Contributed a merged fix for run-level interrupt handling in LangGraph streaming execution.
+
+- Fixed `interrupt_before` and `interrupt_after` forwarding across both streaming paths
+- Added regression coverage for standard interrupt lists and the all-nodes `"*"` sentinel
+- Shipped as part of **Aegra v0.9.25**
+
+`Python` `LangGraph` `AsyncIO` `Testing`
 
 ## Stack
 
