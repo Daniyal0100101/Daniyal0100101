@@ -1,12 +1,8 @@
 <div align="center">
 
-<img width="2064" height="512" alt="banner" src="https://github.com/user-attachments/assets/904596dc-2263-4279-83a3-a61509ace288" />
-
-<br/>
+<img width="2064" height="512" alt="Daniyal Asif profile banner" src="https://github.com/user-attachments/assets/904596dc-2263-4279-83a3-a61509ace288" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Python+%C2%B7+FastAPI+%C2%B7+React+%C2%B7+Next.js;LLM+integrations+%C2%B7+Agentic+workflows;Full-stack+AI+systems+from+API+to+deployment)](https://git.io/typing-svg)
-
-<br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/daniyal-asif-dev)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:dasif1477@gmail.com)
@@ -16,19 +12,13 @@
 
 </div>
 
-<br/>
-
 Full-stack engineer building applied AI products that stay clear, inspectable, and useful with **Python/FastAPI**, **React/Next.js**, and **LLM integrations**.
-
-<br/>
 
 ## What I build
 
 - Practical AI tools with Python backends, React interfaces, and clear user flows
 - Agentic systems that combine LLMs, state, workflows, and human-in-the-loop controls
 - Working vertical slices where reliability and execution matter more than novelty
-
-<br/>
 
 ## Selected Projects
 
@@ -91,8 +81,6 @@ Web app for structured LLM prompt refinement, comparison, and output evaluation.
 </tr>
 </table>
 
-<br/>
-
 ## Stack
 
 <div align="center">
@@ -101,29 +89,23 @@ Web app for structured LLM prompt refinement, comparison, and output evaluation.
 
 </div>
 
-<br/>
-
-## Activity
+## GitHub Stats
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Daniyal0100101&theme=tokyo-night&hide_border=true&area=true)](https://github.com/Ashutosh00710/github-readme-activity-graph)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Daniyal0100101&theme=tokyonight" width="100%" alt="GitHub profile details" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com?user=Daniyal0100101&theme=tokyonight&hide_border=true" width="100%" alt="GitHub contribution streak" />
+
+<br />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Daniyal0100101&theme=tokyonight" width="32%" alt="GitHub statistics" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Daniyal0100101&theme=tokyonight" width="32%" alt="Repositories by language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Daniyal0100101&theme=tokyonight&utcOffset=5" width="32%" alt="Productive coding time" />
 
 </div>
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Daniyal0100101&theme=tokyonight" width="100%" />
-
-</div>
-
-<div align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Daniyal0100101&theme=tokyonight" width="32%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Daniyal0100101&theme=tokyonight" width="32%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Daniyal0100101&theme=tokyonight&utcOffset=5" width="32%" />
-</div>
-
-<br/>
 
 ## Currently
 
