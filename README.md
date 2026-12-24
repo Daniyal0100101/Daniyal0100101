@@ -5,7 +5,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Python+%C2%B7+FastAPI+%C2%B7+React+%C2%B7+Next.js;LLM+integrations+%C2%B7+Agentic+workflows;Full-stack+AI+systems+from+API+to+deployment)](https://git.io/typing-svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/daniyal-asif-dev)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:dasif1477@gmail.com)
+[![Contact](https://img.shields.io/badge/Contact-111827?style=flat-square)](https://www.daniyal-portfolio.dev/#contact)
 [![AWS Certified AI Practitioner](https://img.shields.io/badge/AWS_Certified_AI_Practitioner-FF9900?style=flat-square&logo=amazonaws&logoColor=white)](#)
 [![Google Career Certificates](https://img.shields.io/badge/Google_Career_Certificates-4285F4?style=flat-square&logo=google&logoColor=white)](#)
 [![Lahore, Pakistan](https://img.shields.io/badge/Lahore%2C_Pakistan-2ea44f?style=flat-square)](#)
